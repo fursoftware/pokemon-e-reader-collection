@@ -38,7 +38,7 @@ You need your own copy of the American e-Reader ROM, **e-Reader (USA)**. No ROM 
 | CRC32 | `8B27CD67` | `65A63FCC` |
 | SHA-1 | `4b7005e81ee9ffee333b3f6095c3611800b56588` | `9c1b9781aa422911dea28a9ec82830a64b1270df` |
 
-1. Download [the `.bps` patch](patch/pokemon-e-reader-collection-v2.0.bps).
+1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your e-Reader (USA) ROM and the patch, then apply it.
 4. Play the new ROM in a GBA emulator, or on a flashcart that takes 16 MB games (not tested).

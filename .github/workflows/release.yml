@@ -1,0 +1,19 @@
+# Publishes a release with the patch attached when a version tag (such as v2.0) is pushed.
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" "patch/pokemon-e-reader-collection-$TAG.bps" apply_bps.py \
+            --verify-tag --title "$TAG: Pokémon e-Reader Collection" \
+            --notes "Patch for e-Reader (USA) on Game Boy Advance. Adds a menu with 163 Pokémon-e mini-games, cartoons, Construction and Melody Box programs, and 569 Pokédex cards. You need your own copy of the e-Reader (USA) ROM; no ROM is included. See the [README](https://github.com/$GITHUB_REPOSITORY#how-to-play) for instructions, checksums and known issues."
