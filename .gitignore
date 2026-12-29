@@ -1,0 +1,5 @@
+*.gba
+*.sav
+*.srm
+*.ss[0-9]
+__pycache__/
